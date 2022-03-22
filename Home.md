@@ -1,0 +1,1 @@
+Docker temel kodlarının ne işlemler yaptığını anlatan sayfadır.
